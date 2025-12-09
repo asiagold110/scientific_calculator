@@ -1,9 +1,5 @@
 
 
-Of course! Here is a `README.md` file and a short description for your scientific calculator project.
-
----
-
 ### **README.md**
 
 ```markdown
